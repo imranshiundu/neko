@@ -1,0 +1,16 @@
+# Copy this to ~/.config/neko/config.yaml and fill in your real API credentials locally.
+# Do not commit live secrets.
+
+model: groq:llama-3.3-70b-versatile
+clients:
+  - type: openai-compatible
+    name: groq
+    api_base: https://api.groq.com/openai/v1
+    api_key: ${GROQ_API_KEY}
+
+stream: true
+save: true
+highlight: true
+left_prompt: "{?session {session}{?role /}}{?role {role}}> "
+right_prompt: "{?model {model}}"
+agent_prelude: role:neko

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "web_search",
+    "description": "Search the web via DuckDuckGo HTML results and return the top matches.",
+    "agent": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "The search query."
+        }
+      },
+      "required": ["query"]
+    }
+  },
+  {
+    "name": "web_fetch",
+    "description": "Fetch a URL and return readable extracted page text.",
+    "agent": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "description": "The URL to fetch."
+        }
+      },
+      "required": ["url"]
+    }
+  }
+]

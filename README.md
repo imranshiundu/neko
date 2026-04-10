@@ -170,3 +170,17 @@ Copyright (c) 2023-2025 aichat-developers.
 AIChat is made available under the terms of either the MIT License or the Apache License 2.0, at your option.
 
 See the LICENSE-APACHE and LICENSE-MIT files for license details.
+## Neko wrapper
+
+This fork can also be used as the source for a personalized local assistant called **Neko**.
+
+Neko adds:
+- a dedicated persona and guardrails
+- a separate config directory (`~/.config/neko`)
+- lightweight web search and web fetch tools
+- a stable `neko` launcher wrapper
+
+See:
+- `docs/NEKO.md`
+- `examples/neko/`
+- `scripts/install-neko.sh`
